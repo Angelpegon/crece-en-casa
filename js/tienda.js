@@ -7,7 +7,7 @@
   const root = document.querySelector("[data-shop-root]");
   if (!root) return;
 
-  const UNIT = 89900;
+  const UNIT = 77000;
   const MAX_QTY = 10;
   const CART_KEY = "crece-en-casa:carrito";
   const SPRITE = "assets/icons/sprite.svg?v=cart1";

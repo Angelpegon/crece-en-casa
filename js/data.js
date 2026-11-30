@@ -28,7 +28,7 @@ window.CEC.data = (function () {
   ];
 
   const areas = [
-    { id: "vocabulario", label: "Vocabulario y significado", icon: "i-vocabulario", tone: "blue" },
+    { id: "vocabulario", label: "Vocabulario", icon: "i-vocabulario", tone: "blue" },
     { id: "comprension", label: "Comprensión del lenguaje", icon: "i-comprension", tone: "coral" },
     { id: "expresion", label: "Expresión del lenguaje", icon: "i-expresion", tone: "lavender" },
     { id: "interaccion", label: "Interacción comunicativa", icon: "i-interaccion", tone: "violet" },
@@ -54,8 +54,8 @@ window.CEC.data = (function () {
   const experienceSkills = [
     { id: "vocabulario", label: "Vocabulario", areaId: "vocabulario" },
     { id: "comprension", label: "Comprensión del lenguaje", areaId: "comprension" },
-    { id: "combinacion", label: "Combinación de palabras y frases", areaId: "expresion" },
-    { id: "narracion", label: "Narración y conversación", areaId: "interaccion" },
+    { id: "combinacion", label: "Expresión del lenguaje", areaId: "expresion" },
+    { id: "narracion", label: "Interacción comunicativa", areaId: "interaccion" },
   ];
 
   /* Tiempo disponible de la familia (orientativo). Se alinea a duraciones reales de las fichas. */
